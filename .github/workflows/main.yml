@@ -69,7 +69,7 @@ jobs:
             ${{ runner.os }}-maven-
 
       - name: Afficher DEPLOY_ENV
-        run: echo "Environnement cible : ${{ env.DEPLOY_ENV }}"
+        run: 'echo "Environnement cible : ${{ env.DEPLOY_ENV }}"'
 
       - name: Exécuter les tests unitaires
         run: mvn test
